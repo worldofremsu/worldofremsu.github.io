@@ -1,0 +1,54 @@
+baseURL = 'https://worldofremsu.github.io/'
+theme = 'spectra'
+defaultContentLanguage = 'en'
+
+[languages]
+  [languages.en]
+    languageCode = 'en-gb'
+    languageName = 'English'
+    title = "Ville's World!"
+    weight = 1
+
+    [languages.en.params]
+      author = 'Ville Remsu'
+      tagline = 'R&D Engineer'
+      bio = 'MSci in Applied Chemistry & Chemical Engineering'
+      description = '<site description for search engines>'
+      # avatar = '/images/avatar.webp'   # put the file in static/images/
+
+    [[languages.en.params.social]]
+      name = 'GitHub'
+      url = 'https://github.com/remsuville'
+
+    [[languages.en.params.social]]
+      name = 'LinkedIn'
+      url = 'https://www.linkedin.com/in/remsuville'
+
+    [[languages.en.menus.main]]
+      name = "Home"
+      pageRef = "/"
+      weight = 1
+      pre = "⌂"
+      
+    [[languages.en.menus.main]]
+      name = "Blog"
+      pageRef = "/posts"
+      weight = 2
+      pre = "✎"
+
+    [[languages.en.menus.main]]
+      name = 'Projects'
+      pageRef = '/projects'
+      weight = 3
+      pre = '⚒'
+      
+    [[languages.en.menus.main]]
+      name = 'About'
+      pageRef = '/about'
+      weight = 4
+      pre = 'ⓘ'
+
+[params]
+  bannerTitle = 'Welcome to'
+  bannerHighlight = "Ville's Blog!"
+  bannerSubtitle = '// The place of endless tech yap'

@@ -1,0 +1,3 @@
+[submodule "themes/spectra"]
+	path = themes/spectra
+	url = https://github.com/JoeYang1412/hugo-theme-spectra
