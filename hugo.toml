@@ -4,8 +4,8 @@ defaultContentLanguage = 'en'
 
 [languages]
   [languages.en]
-    languageCode = 'en-gb'
-    languageName = 'English'
+    locale = 'en-gb'
+    label = 'English'
     title = "Ville's World!"
     weight = 1
 
