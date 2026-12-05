@@ -1,0 +1,36 @@
+{{ define "main" }}
+
+{{ if ne site.Params.showBanner false }}{{- partial "banner.html" . -}}{{ end }}
+
+<style>
+  .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+  .project-grid .post-card { aspect-ratio: 1; margin: 0; }
+  .project-grid .project-cover { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .project-grid .post-card-body { justify-content: flex-start; padding: 1.4rem; margin: 0; background: linear-gradient(rgba(10, 15, 30, 0.85), rgba(10, 15, 30, 0.5) 30%, transparent 55%); }
+  .project-grid .post-card h3 a, .project-grid .post-card-meta { color: #fff; }
+  .project-grid .post-card-body::after { display: none; }
+  .project-grid .project-credit { position: absolute; right: 0; bottom: 0; padding: 2px 6px; font-size: 0.6rem; background: var(--bg-surface); }
+</style>
+
+<main class="main-content">
+  <h2 class="section-title">{{ .Title }}</h2>
+
+  <div class="project-grid">
+  {{ range .Pages }}
+  <article class="post-card">
+    {{ with .Resources.GetMatch (.Params.cover | default "cover.*") }}
+    <img class="project-cover" src="{{ (.Fill "700x700 webp center").RelPermalink }}" alt="">
+    {{ end }}
+    <div class="post-card-body">
+      <div class="post-card-meta"><span>GitHub</span></div>
+      <h3><a href="{{ .Params.link }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a></h3>
+      {{ with .Params.credit }}<small class="project-credit">{{ . }}</small>{{ end }}
+    </div>
+  </article>
+  {{ end }}
+  </div>
+</main>
+
+{{- partial "footer.html" . -}}
+
+{{ end }}

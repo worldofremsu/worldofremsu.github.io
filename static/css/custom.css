@@ -1,0 +1,19 @@
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-grid .post-card {
+  aspect-ratio: 1 / 1;
+  margin-bottom: 0;
+}
+
+.project-grid .post-card-body {
+  padding: 1.5rem;
+}
+
+.project-grid .post-card p {
+  -webkit-line-clamp: 4;
+  margin-bottom: 0;
+}
