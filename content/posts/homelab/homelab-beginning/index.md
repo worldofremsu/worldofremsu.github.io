@@ -1,7 +1,7 @@
 ---
-title: "Beginning of the Homelabbing Journey"
+title: "Getting Started with Homelabbing"
 date: 2026-12-05
-draft: true
+draft: false
 tags: [homelab, self-hosted, proxmox, Docker, debian]
 series: []
 toc: true
